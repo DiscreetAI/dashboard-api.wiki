@@ -31,7 +31,7 @@ The Dashboard API is the backend for the Dashboard UI. It supports functions suc
 - Creating API Keys for a repo (automatic upon repo creation)
 
 #### ENDPOINTS
-*See Dashboard API's Documentation.*
+[See Dashboard API's Endpoints page.](https://github.com/DataAgora/dashboard-api/wiki/Dashboard-API-Endpoints)
 
 #### HOSTING
 The Dashboard API is built with Python + Flask + Serverless and hosted in AWS Lambda (region: *us-west-1*) at https://mf1cxij8x6.execute-api.us-west-1.amazonaws.com/dev/. The source code can be found in the [dashboard-api GitHub repo](https://github.com/DataAgora/dashboard-api).
