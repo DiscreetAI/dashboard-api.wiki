@@ -1,0 +1,1 @@
+An overview of the endpoints available can be found [here](https://documenter.getpostman.com/view/7063516/S1TZxanC?version=latest).
